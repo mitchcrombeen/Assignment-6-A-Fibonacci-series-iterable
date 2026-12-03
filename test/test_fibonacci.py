@@ -31,3 +31,7 @@ def test_constructor_10_produces_0_1_1_2_3_5_8_13_21_34_55():
     Given a value of 10, the iterator should produce [0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55]
     """
     assert list(Fibonacci(10)) == [0,1,1,2,3,5,8,13,21,34,55]
+
+def test_negative_values_produce_empty_list():
+    """Given a negative value, the iterator should produce an empty list."""
+    assert(list(Fibonacci(-1))) == []
