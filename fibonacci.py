@@ -8,3 +8,19 @@ class Fibonacci:
             raise ValueError("Fibonacci length must be an integer")
 
         self.stop = stop
+        self.current_value = 0
+        self.fibonacci_value = 0
+
+    def __iter__(self):
+        """Returns the instance object which is an iterator"""
+        return self
+
+    def __next__(self):
+        """Defines the instance object as an iterator"""
+
+        if self.current_value > self.stop: #check if iteration should continue
+            raise StopIteration
+
+        self.current_value += 1 #add to iteration counter
+
+        return self.fibonacci_value #return the fibonacci value

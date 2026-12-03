@@ -7,3 +7,7 @@ def test_raises_value_error_if_not_given_integer():
     """If constructed with a value other than an integer, the Fibonacci constructor should raise a ValueError."""
     with pytest.raises(ValueError):
         Fibonacci("ten")
+
+def test_constructor_0_produces_default_list():
+    """Given a constructor value of 0, the iterator should produce the values [0] if cast as a list."""
+    assert list(Fibonacci(0)) == [0]
