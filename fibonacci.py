@@ -9,7 +9,7 @@ class Fibonacci:
 
         self.stop = stop
         self.current_value = 0
-        self.fibonacci_value = 0
+        self.fibonacci_value = -1
 
     def __iter__(self):
         """Returns the instance object which is an iterator"""
@@ -22,5 +22,6 @@ class Fibonacci:
             raise StopIteration
 
         self.current_value += 1 #add to iteration counter
+        self.fibonacci_value += 1 #add to the fibonacci value
 
         return self.fibonacci_value #return the fibonacci value

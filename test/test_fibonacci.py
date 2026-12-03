@@ -11,3 +11,7 @@ def test_raises_value_error_if_not_given_integer():
 def test_constructor_0_produces_default_list():
     """Given a constructor value of 0, the iterator should produce the values [0] if cast as a list."""
     assert list(Fibonacci(0)) == [0]
+
+def test_constructor_1_produces_01():
+    """Given a constructor value of 1, the iterator should produce the values [0, 1] if cast as a list."""
+    assert list(Fibonacci(1)) == [0,1]
