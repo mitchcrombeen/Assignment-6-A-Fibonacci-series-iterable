@@ -27,8 +27,10 @@ class Fibonacci:
             self.fibonacci_value += 1 #add to the fibonacci value
 
         else:
+            sum = self.previous_value
+            self.previous_value = self.fibonacci_value  # update value to add next iteration
             self.current_value += 1
-            self.fibonacci_value += self.previous_value #
-            self.previous_value = self.fibonacci_value #update value to add next iteration
+            self.fibonacci_value += sum
+
 
         return self.fibonacci_value #return the fibonacci value
