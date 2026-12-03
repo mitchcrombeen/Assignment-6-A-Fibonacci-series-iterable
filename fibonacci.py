@@ -10,6 +10,7 @@ class Fibonacci:
         self.stop = stop
         self.current_value = 0
         self.fibonacci_value = -1
+        self.previous_value = 0
 
     def __iter__(self):
         """Returns the instance object which is an iterator"""
@@ -21,7 +22,13 @@ class Fibonacci:
         if self.current_value > self.stop: #check if iteration should continue
             raise StopIteration
 
-        self.current_value += 1 #add to iteration counter
-        self.fibonacci_value += 1 #add to the fibonacci value
+        if self.current_value <= 1: #first addition needs to be set to 1
+            self.current_value += 1 #add to iteration counter
+            self.fibonacci_value += 1 #add to the fibonacci value
+
+        else:
+            self.current_value += 1
+            self.fibonacci_value += self.previous_value #
+            self.previous_value = self.fibonacci_value #update value to add next iteration
 
         return self.fibonacci_value #return the fibonacci value

@@ -15,3 +15,7 @@ def test_constructor_0_produces_default_list():
 def test_constructor_1_produces_01():
     """Given a constructor value of 1, the iterator should produce the values [0, 1] if cast as a list."""
     assert list(Fibonacci(1)) == [0,1]
+
+def test_constructor_2_produces_011():
+    """Given a constructor value of 2, the iterator should produce the values [0, 1, 1]."""
+    assert list(Fibonacci(2)) == [0,1,1]
